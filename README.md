@@ -1,8 +1,10 @@
 # Skill Index
 
-This directory contains **80 skills**, grouped into six categories: **Nature Paper Workflow**, **General Academic Writing**, **Pre/Post-Submission Quality Control**, **Investment Research (AI Berkshire)**, **Caveman / Code Workflow & Token Compression**, and **Engineering / Efficiency / Content Tools**.
+English | [中文](README.zh.md)
 
-> Source notes: The Caveman series comes from `JuliusBrussee/caveman`; `find-skills` comes from `vercel-labs/skills`; `humanizer` comes from `blader/humanizer`; `last30days` comes from `mvanhorn/last30days-skill`; the rest are mostly local skills.
+This directory contains **95 unique skills** (plus the `computer-use` alias symlink to `orca-computer-use`), grouped into seven categories: **Nature Paper Workflow**, **General Academic Writing**, **Pre/Post-Submission Quality Control**, **Investment Research (AI Berkshire)**, **Caveman / Code Workflow & Token Compression**, **Engineering, Automation & Orca Orchestration**, and **Frontend Design, Visuals, Media & Content Tools**.
+
+> Source notes: The Caveman series comes from `JuliusBrussee/caveman`; `find-skills` comes from `vercel-labs/skills`; `humanizer` comes from `blader/humanizer`; `code-humanizer` comes from `LeonardNJU/code-humanizer`; `last30days` comes from `mvanhorn/last30days-skill`; `ai-image-generation` / `ai-video-generation` wrap `inference.sh` (`belt`); the Orca/Magpie-linked tools (`agent-browser`, `agent-desktop*`, `orca-*`, `orchestration`, `hallmark`, `unslop`) come from the local Magpie/Orca library; the rest are local skills.
 
 ---
 
@@ -35,6 +37,7 @@ This directory contains **80 skills**, grouped into six categories: **Nature Pap
 |---|---|
 | **arxiv-paper-writer** | Write arXiv ML/AI review articles using the IEEEtran template and verified BibTeX citations. |
 | **scientific-writing** | General scientific manuscript / abstract / figure / reference writing and revision. |
+| **academic-humanizer** | Improve clarity and voice of AI-assisted academic writing (papers, theses, rebuttals) and NSF/NIH funding proposals while matching claims to evidence/feasibility and never altering numbers, results, or citations. |
 | **academic-researcher** | Literature reviews, paper summaries, methodology comparison, and research-gap identification. |
 | **academic-presentations** | Create academic slide decks and optionally demo videos from research papers, including TTS narration. |
 | **conference-paper-writing** | ML/AI conference papers (NeurIPS / ICML / ICLR / ACL, etc.), conference-first workflow. |
@@ -114,35 +117,57 @@ This directory contains **80 skills**, grouped into six categories: **Nature Pap
 
 ---
 
-## 🔧 6. Engineering / Efficiency / Content Tools
+## 🔧 6. Engineering, Automation & Orca Orchestration
 
 | Skill | Purpose |
 |---|---|
 | **find-skills** | Help users discover and install agent skills when they ask "how do I do X", "find a skill for X", "is there a skill that can...", or want to extend capabilities. |
+| **agent-browser** | Fast browser automation CLI (`agent-browser`) via CDP with accessibility-tree snapshots and compact `@eN` element refs; also supports Electron apps, Slack workspace automation, QA/dogfooding, and cloud sandboxes. |
 | **playwright** | Automate a real browser from the terminal (navigation, form filling, snapshots, screenshots, data extraction, UI-flow debugging) via `playwright-cli` or the bundled wrapper script. |
 | **playwright-cli** | Automate browser interactions, test web pages, and work with Playwright tests. |
+| **agent-desktop** | Cross-platform desktop GUI automation (`agent-desktop`) via native accessibility trees on macOS, Windows, and Linux; runs headless by default with an observe-act-verify workflow. |
+| **agent-desktop-macos** | macOS setup and troubleshooting for `agent-desktop`: Accessibility/Screen Recording/Automation permissions (TCC), native AX element tokens, Spaces/full-screen windows, and headless refusals. |
+| **orca-cli** | Operate Orca-managed worktrees, folder contexts, terminals, repos, automations, worktree comments, agent handoffs, and Orca's embedded browser through the `orca` CLI. |
+| **orca-computer-use** *(alias: `computer-use`)* | Drive local native app GUIs and external browser windows in the background via `orca computer` (accessibility tree, clicks, typing, menus, dialogs, screenshots) when CLI/API paths cannot reach them. |
+| **orchestration** | Run and supervise work across separate Orca worker agents (task DAGs, ask/reply, decision gates, multi-agent fan-out across worktrees/branches or cross-agent review such as Codex/Claude). |
+| **code-humanizer** | Detect and clean up structural AI coding slop (reimplemented existing helpers, broad exception swallowing, speculative abstractions, `_v2` copies, narrating comments) with test-backed behavior preservation, or prevent it in Guard mode. |
 | **pdf** | Read / create / review PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf`. |
 | **jupyter-notebook** | Create / scaffold / edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; use bundled templates and `new_notebook.py`. |
-| **last30days** | Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check. |
 | **security-best-practices** | Perform language/framework-specific security best-practice reviews. Trigger only when the user explicitly requests security best practices, a security review/report, or secure-by-default coding help; supported languages: Python, JavaScript/TypeScript, Go. |
 | **security-threat-model** | Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations; writes a concise Markdown threat model. Trigger only for explicit threat-modeling requests. |
 | **gh-fix-ci** | Debug/fix failing GitHub PR checks that run in GitHub Actions; use `gh` to inspect checks and logs, summarize failure context, draft a fix plan, and implement only after explicit approval. External providers are out of scope. |
-| **bottleneck-hunter** | AI Berkshire skill: supply-chain bottleneck hunter: AI-driven global industrial-chain bottleneck arbitrage. |
+
+---
+
+## 🎨 7. Frontend Design, Visuals, Media & Content Tools
+
+| Skill | Purpose |
+|---|---|
+| **design-taste-frontend** | `tasteskill v2` anti-slop frontend art-direction skill distilled from 247 curated gallery sites; deals researched visual directions (`draw.mjs`), enforces a no-ornament house style in a real browser (`inspect.mjs`), and runs a multi-width screenshot look-and-fix loop. |
+| **hallmark** | Design skill for new websites and pages so they look designed rather than generated; enforces strict CSS/token/typography/copy floors (`sloplint.mjs`) and dealt themes. |
+| **impeccable** | Full-lifecycle UI/UX craft skill for websites, dashboards, product UI, and native iOS/Android screens across Persuade / Operate / Read / Experience modes; covers `DESIGN.md` tokens, layout, typography, color, motion, accessibility, and critique/audit/polish. |
+| **answer-me-with-html** | Turn complex explanations, flows, comparisons, or diagnostics into a single-page visual HTML explainer (and optional explainer videos) from a Markdown draft via the bundled `am` CLI. |
+| **ai-image-generation** | Generate and edit AI images across 50+ models (GPT-Image-2.6, FLUX, Gemini, Grok, Seedream, Reve, etc.) via `inference.sh` (`belt`) CLI; supports text-to-image, image-to-image, inpainting, LoRA, and upscaling. |
+| **ai-video-generation** | Generate and edit AI videos across 40+ models (Google Veo 3.1, Seedance 2.5, Kling v4, Runway Gen-4.5, Wan 2.7, Grok, etc.) via `inference.sh` (`belt`) CLI; supports T2V, I2V, reference-to-video, lipsync, avatars, and upscaling. |
 | **humanizer** | Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing/reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler. Based on Wikipedia's "Signs of AI writing." |
+| **unslop** | Edit or audit prose for AI writing patterns (`rewrite`, `cleanup`, `teach`, `mimic`), build and calibrate a personal voice profile, and score outputs against a rubric. |
+| **last30days** | Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check. |
+| **bottleneck-hunter** | AI Berkshire skill: supply-chain bottleneck hunter: AI-driven global industrial-chain bottleneck arbitrage. |
 
 ---
 
 ## 📌 Quick Selection Guide
 
 - **For a Nature journal paper** -> orchestrate with `paper-workflow` and call the `nature-*` series by stage.
-- **For conference papers / general scientific writing** -> `conference-paper-writing`, `scientific-writing`, `academic-researcher`, `academic-presentations`, `arxiv-paper-writer`.
+- **For conference papers / general scientific writing** -> `conference-paper-writing`, `scientific-writing`, `academic-humanizer`, `academic-researcher`, `academic-presentations`, `arxiv-paper-writer`.
 - **For pre-submission quality control** -> `submission-audit`, `manuscript-optimizer`, `citation-verifier`, `data-availability`, `results-analysis`, `results-section-revision`.
 - **For investment stock picking / earnings / portfolio** -> the `investment-research` series (AI Berkshire framework).
 - **To save tokens / compress code workflows / explore repositories** -> the `caveman` series; use `caveman-review` for code review, `caveman-commit` for commits, `caveman-compress` for memory files, `caveman-stats` for stats, and `caveman-explore` or `cavecrew` for cold-start exploration.
-- **For engineering** -> `playwright`, `playwright-cli`, `pdf`, `jupyter-notebook`, `security-*`, `gh-fix-ci`.
-- **For recent discussion / humanizing text / finding skills** -> `last30days`, `humanizer`, `find-skills`.
+- **For engineering, browser/desktop automation & Orca multi-agent workflows** -> `agent-browser`, `playwright`, `playwright-cli`, `agent-desktop`, `agent-desktop-macos`, `orca-cli`, `orca-computer-use` (`computer-use`), `orchestration`, `code-humanizer`, `pdf`, `jupyter-notebook`, `security-*`, `gh-fix-ci`.
+- **For frontend UI design, visual explainers & AI media** -> `design-taste-frontend`, `hallmark`, `impeccable`, `answer-me-with-html`, `ai-image-generation`, `ai-video-generation`.
+- **For humanizing prose, recent discussions, or finding skills** -> `humanizer`, `unslop`, `last30days`, `find-skills`.
 - **If unsure** -> use `find-skills` first.
 
 ---
 
-Total: **80 skills**.
+Total: **95 unique skills** (plus `computer-use` symlink alias to `orca-computer-use`).
